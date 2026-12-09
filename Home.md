@@ -17,4 +17,4 @@ Calculator — консольный калькулятор, разработан
 
 ## Навигация
 
-[Руководство пользователя](User-Guide)
+[Руководство пользователя](https://github.com/Kirill-giojow/Calculator/wiki/User-Guide)
